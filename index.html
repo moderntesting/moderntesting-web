@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Modern Testing</title>
+  <meta name="description" content="Modern Testing: not that modern, and not that much about testing. The Modern Testing principles and the AB Testing podcast.">
+  <link rel="canonical" href="https://moderntesting.org/">
+  <link rel="icon" type="image/png" href="images/favicon.png">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+  <meta property="og:title" content="Modern Testing">
+  <meta property="og:description" content="Not that modern, and not that much about testing.">
+  <meta property="og:url" content="https://moderntesting.org/">
+  <meta property="og:image" content="https://moderntesting.org/images/ab-testing-sticker.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --ink: #403836;
+      --ink-soft: #6b625f;
+      --orange: #f0983f;
+      --orange-deep: #c46d17;
+      --blue: #40b4e0;
+      --blue-deep: #1f7fa6;
+      --bg: #fbf8f4;
+      --card: #ffffff;
+      --rule: #e8e1d9;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --ink: #f1ece7;
+        --ink-soft: #b9b0aa;
+        --orange-deep: #f5ad63;
+        --blue-deep: #6fcbee;
+        --bg: #221d1b;
+        --card: #2d2725;
+        --rule: #453d3a;
+      }
+    }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font: 18px/1.65 "Nunito", system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+    a { color: var(--blue-deep); text-underline-offset: 3px; }
+    a:hover { color: var(--orange-deep); }
+    .wrap { max-width: 760px; margin: 0 auto; padding: 0 20px; }
+
+    header { padding: 48px 0 24px; text-align: center; }
+    header img { width: min(360px, 80%); height: auto; }
+    h1 { font-size: clamp(2.2rem, 6vw, 3.2rem); line-height: 1.1; font-weight: 800; margin: 20px 0 6px; letter-spacing: -0.01em; }
+    .tagline { margin: 0; color: var(--ink-soft); font-style: italic; }
+
+    section { margin: 40px 0; }
+    h2 { font-size: 1.6rem; font-weight: 800; line-height: 1.25; margin: 0 0 12px; }
+    h3 { font-size: 1.2rem; font-weight: 800; margin: 32px 0 10px; }
+
+    .cta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 20px; }
+    .button {
+      display: inline-block; padding: 10px 20px; border-radius: 999px;
+      font-weight: 800; text-decoration: none; color: #403836;
+      background: var(--orange); border: 3px solid #403836;
+    }
+    .button.alt { background: var(--blue); }
+    .button:hover { color: #403836; transform: translateY(-1px); }
+    .note { font-size: 0.9rem; color: var(--ink-soft); }
+
+    .mission {
+      background: var(--card); border: 3px solid var(--ink); border-radius: 20px;
+      padding: 24px 28px; text-align: center;
+    }
+    .mission p { margin: 0; font-size: clamp(1.3rem, 4vw, 1.7rem); font-weight: 800; line-height: 1.3; }
+    .mission .label { font-size: 0.85rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em; color: var(--ink-soft); margin-bottom: 8px; }
+
+    ol.principles { counter-reset: p; list-style: none; padding: 0; margin: 0; }
+    ol.principles li {
+      counter-increment: p; position: relative;
+      padding: 14px 16px 14px 60px; margin: 10px 0;
+      background: var(--card); border: 1px solid var(--rule); border-radius: 14px;
+    }
+    ol.principles li::before {
+      content: counter(p); position: absolute; left: 14px; top: 12px;
+      width: 32px; height: 32px; border-radius: 8px;
+      display: grid; place-items: center;
+      font-weight: 800; color: #403836; background: var(--orange);
+    }
+    ol.principles.original li::before { background: var(--blue); }
+
+    footer {
+      border-top: 1px solid var(--rule); margin-top: 56px; padding: 24px 0 40px;
+      font-size: 0.9rem; color: var(--ink-soft);
+    }
+    footer p { margin: 6px 0; }
+    .cc img { vertical-align: middle; margin-right: 8px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <img src="images/ab-testing-sticker.png" width="900" height="654" alt="AB Testing #OneOfTheThree logo">
+      <h1>Modern Testing</h1>
+      <p class="tagline">not that modern, and not that much about testing</p>
+    </header>
+
+    <main>
+      <section>
+        <h2>Welcome to Modern Testing</h2>
+        <p>Welcome to the new home of Modern Testing. The AB Testing Podcast is now hosted at <a href="https://anchor.fm/abtesting">Anchor FM</a>, but Brent and I (and probably some of the three) will add content here from time to time.</p>
+        <div class="cta">
+          <a class="button" href="https://anchor.fm/abtesting">AB Testing Podcast</a>
+          <a class="button alt" href="https://join.slack.com/t/oneofthethree/shared_invite/zt-3k4yy10c5-oGP8MUx8Vsj6CaHuzTcSPA">Join the Slack</a>
+        </div>
+      </section>
+
+      <section>
+        <h2>Discuss the Podcast</h2>
+        <p><a href="https://join.slack.com/t/oneofthethree/shared_invite/zt-3k4yy10c5-oGP8MUx8Vsj6CaHuzTcSPA">Join our Slack group</a> to talk to us (and other listeners) about the podcast, modern testing, or whatever else is on your mind.</p>
+        <p class="note">Note: this link now expires every 30 days. If it doesn’t work, that means I forgot to update it, and you can email me at update-the-damn-link at angryweasel.com.</p>
+      </section>
+
+      <section class="mission">
+        <p class="label">The Modern Testing Mission Statement</p>
+        <p>Accelerate the Achievement of Shippable Quality</p>
+      </section>
+
+      <section>
+        <h2>The Modern Testing Principles</h2>
+        <p>These continue to be a work in progress. Feel free to join our Slack group for a more detailed discussion.</p>
+        <p>We’ve said many times that the principles aren’t that modern, and aren’t about testing. These evolved during our discussions on how we were seeing (and still see) people who were testers in the early days of Agile and rapid releases provide value to their teams in new ways. In many ways, these are <strong>delivery principles</strong>, but we’re not going to change the name.</p>
+        <p>That said, we’ve been floating the idea of rephrasing these slightly to focus on whole team delivery. That updated list looks like this.</p>
+
+        <h3>MT Principles 2.0</h3>
+        <ol class="principles">
+          <li>Our priority is improving the business.</li>
+          <li>We use models like Lean Thinking and the Theory of Constraints to help identify, prioritize and mitigate bottlenecks from the system.</li>
+          <li>We are a force for continuous improvement, and adapt and optimize our practices in order to succeed, rather than using safety nets to catch our failures.</li>
+          <li>We care deeply about the quality culture of our team, and we coach, lead, and nurture our team towards a more mature quality culture.</li>
+          <li>We believe that the customer is the only one capable to judge and evaluate the quality of our product.</li>
+          <li>We use data extensively to deeply understand customer usage and then close the gaps between product hypotheses and business impact.</li>
+          <li>We expand abilities and knowhow across the team; understanding that this may reduce (or eliminate) the need for dedicated specialists.</li>
+        </ol>
+
+        <h3>The seven original principles of Modern Testing</h3>
+        <ol class="principles original">
+          <li>Our priority is improving the business.</li>
+          <li>We accelerate the team, and use models like Lean Thinking and the Theory of Constraints to help identify, prioritize and mitigate bottlenecks from the system.</li>
+          <li>We are a force for continuous improvement, helping the team adapt and optimize in order to succeed, rather than providing a safety net to catch failures.</li>
+          <li>We care deeply about the quality culture of our team, and we coach, lead, and nurture the team towards a more mature quality culture.</li>
+          <li>We believe that the customer is the only one capable to judge and evaluate the quality of our product.</li>
+          <li>We use data extensively to deeply understand customer usage and then close the gaps between product hypotheses and business impact.</li>
+          <li>We expand testing abilities and knowhow across the team; understanding that this may reduce (or eliminate) the need for a dedicated testing specialist.</li>
+        </ol>
+      </section>
+    </main>
+
+    <footer>
+      <p class="cc"><a rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/"><img alt="Creative Commons License" width="88" height="31" src="https://i.creativecommons.org/l/by-sa/4.0/88x31.png"></a>Modern Testing Principles by <a href="https://moderntesting.org/">AB Testing</a> are licensed under a <a rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International License</a>.</p>
+      <p>© Modern Testing. All rights reserved.</p>
+    </footer>
+  </div>
+</body>
+</html>
