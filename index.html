@@ -11,7 +11,9 @@
   <meta property="og:title" content="Modern Testing">
   <meta property="og:description" content="Not that modern, and not that much about testing.">
   <meta property="og:url" content="https://moderntesting.org/">
-  <meta property="og:image" content="https://moderntesting.org/images/ab-testing-sticker.png">
+  <meta property="og:image" content="https://moderntesting.org/images/start-differently-social.jpg">
+  <meta property="og:image:alt" content="Start Differently, a novel by Alan Page">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
@@ -90,6 +92,31 @@
     }
     ol.principles.original li::before { background: var(--blue); }
 
+    .book {
+      display: grid; grid-template-columns: 220px 1fr; gap: 28px; align-items: center;
+      background: var(--card); border: 3px solid var(--ink); border-radius: 20px;
+      padding: 28px;
+    }
+    .book img {
+      width: 100%; height: auto; display: block; border-radius: 4px;
+      box-shadow: 0 10px 24px rgba(0,0,0,0.25);
+    }
+    .book .label {
+      display: inline-block; margin: 0 0 8px; padding: 2px 10px; border-radius: 999px;
+      font-size: 0.8rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em;
+      color: #403836; background: var(--orange);
+    }
+    .book h2 { margin-bottom: 4px; font-size: clamp(1.7rem, 5vw, 2.1rem); }
+    .book .subtitle { margin: 0 0 12px; font-weight: 600; color: var(--ink-soft); }
+    .book p { margin: 0 0 12px; }
+    .book .cta { margin-top: 16px; }
+    .book .note { margin: 10px 0 0; }
+    @media (max-width: 600px) {
+      .book { grid-template-columns: 1fr; padding: 22px; text-align: center; }
+      .book img { max-width: 220px; margin: 0 auto; }
+      .book .cta { justify-content: center; }
+    }
+
     footer {
       border-top: 1px solid var(--rule); margin-top: 56px; padding: 24px 0 40px;
       font-size: 0.9rem; color: var(--ink-soft);
@@ -107,6 +134,22 @@
     </header>
 
     <main>
+      <section class="book" aria-labelledby="book-title">
+        <a href="https://www.amazon.com/dp/B0HS2S459M">
+          <img src="images/start-differently-cover.jpg" width="600" height="900" alt="Cover of Start Differently by Alan Page: a hiker on a ridge looking toward a winding path and a rising sun">
+        </a>
+        <div>
+          <p class="label">New book</p>
+          <h2 id="book-title">Start Differently</h2>
+          <p class="subtitle">How Your System Shapes What Your Team Delivers</p>
+          <p>A novel about modern testing. The ideas behind the Modern Testing principles, told as a story.</p>
+          <div class="cta">
+            <a class="button" href="https://www.amazon.com/dp/B0HS2S459M">Pre-order on Kindle</a>
+          </div>
+          <p class="note">Paperback available to order December 10.</p>
+        </div>
+      </section>
+
       <section>
         <h2>Welcome to Modern Testing</h2>
         <p>Welcome to the new home of Modern Testing. The AB Testing Podcast is now hosted at <a href="https://anchor.fm/abtesting">Anchor FM</a>, but Brent and I (and probably some of the three) will add content here from time to time.</p>
